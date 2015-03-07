@@ -13,7 +13,7 @@ Parses get route; this route doesn't expose any properties.
 
 **Example**:
 ```js
-baasicLoginRouteService.get.expand({});               
+baasicApplicationSettingsRouteService.get.expand({});               
 ```
 
 
@@ -24,7 +24,7 @@ Parses update route; this route doesn't expose any properties.
 
 **Example**:
 ```js
-baasicLoginRouteService.update.expand({});               
+baasicApplicationSettingsRouteService.update.expand({});               
 ```
 
 
@@ -35,7 +35,7 @@ Parses and expands URI templates based on [RFC6570](http://tools.ietf.org/html/r
 
 **Example**:
 ```js
-uriTemplateService.parse("route/{?embed,fields,options}").expand({embed: "embeddedResource"});
+baasicApplicationSettingsRouteService.parse("route/{?embed,fields,options}").expand({embed: "embeddedResource"});
 ```
 
 

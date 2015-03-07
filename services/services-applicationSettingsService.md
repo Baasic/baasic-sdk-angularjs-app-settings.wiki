@@ -50,7 +50,7 @@ Returns a promise that is resolved once the remove action has been performed. If
 **Example**:
 ```js
 // Existing resource is a resource previously fetched using get action.				 
-baasicUserService.remove(existingResource)
+baasicApplicationSettingsService.remove(existingResource)
 .success(function (data) {
   // perform success action here
 })
@@ -68,7 +68,7 @@ Returns a promise that is resolved once the activate action has been performed. 
 **Example**:
 ```js
 // Existing resource is a resource previously fetched using get action.				 
-baasicUserService.activate(existingResource)
+baasicApplicationSettingsService.activate(existingResource)
 .success(function (data) {
   // perform success action here
 })
@@ -86,7 +86,7 @@ Returns a promise that is resolved once the deactivate action has been performed
 **Example**:
 ```js
 // Existing resource is a resource previously fetched using get action.				 
-baasicUserService.deactivate(existingResource)
+baasicApplicationSettingsService.deactivate(existingResource)
 .success(function (data) {
   // perform success action here
 })
