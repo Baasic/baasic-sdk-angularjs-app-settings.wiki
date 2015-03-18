@@ -1,10 +1,21 @@
 # baasicApplicationSettingsService
 
-
+Baasic App Settings Service provides an easy way to consume Baasic App Settings REST API.
 
 
 
 * * *
+
+### baasicApplicationSettingsService.routeService() 
+
+Provides direct access to `baasicApplicationSettingsService`.
+
+
+**Example**:
+```js
+baasicApplicationSettingsService.routeService.get.expand(expandObject);
+```
+
 
 ### baasicApplicationSettingsService.get() 
 
@@ -25,7 +36,7 @@ baasicApplicationSettingsService.get()
 
 ### baasicApplicationSettingsService.update() 
 
-Returns a promise that is resolved once the update application settings action has been performed.
+Returns a promise that is resolved once the update application settings action has been performed. This action updates the application setting resource.
 
 
 **Example**:
@@ -80,7 +91,7 @@ baasicApplicationSettingsService.activate(existingResource)
 
 ### baasicApplicationSettingsService.deactivate() 
 
-Returns a promise that is resolved once the deactivate action has been performed. If the action is successfully completed the application deactivated.
+Returns a promise that is resolved once the deactivate action has been performed. If the action is successfully completed the application is deactivated.
 
 
 **Example**:
@@ -104,7 +115,4 @@ baasicApplicationSettingsService.deactivate(existingResource)
 **Author:** Mono-Software
 
 **License:** MIT 
-
-**Overview:** Application settings service.
-
 

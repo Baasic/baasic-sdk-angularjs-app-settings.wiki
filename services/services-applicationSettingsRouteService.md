@@ -1,6 +1,6 @@
 # baasicApplicationSettingsRouteService
 
-
+Baasic App Settings Route Service provides Baasic route templates which can then be expanded to Baasic REST URI's through the [URI Template](https://github.com/Baasic/uritemplate-js) by providing it with an object that contains URI parameters. `baasiAapplicationSettingsService` uses `baasicApplicationSettingsRouteService` to obtain a part of needed routes while the other part is obtained through HAL. Route services by convention use the same function names as their corresponding services.
 
 
 
@@ -47,7 +47,4 @@ baasicApplicationSettingsRouteService.parse("route/{?embed,fields,options}").exp
 **Author:** Mono-Software
 
 **License:** MIT 
-
-**Overview:** Application settings route service.
-
 

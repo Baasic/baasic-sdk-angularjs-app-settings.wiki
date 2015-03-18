@@ -1,7 +1,7 @@
 **Baasic App. Settings Navigation**
 
+ * [Home](home)
  * [baasicAppSettings.moduleDefinition](baasicAppSettings.moduleDefinition)
- * [home.markdown](home.markdown)
 
 * services
 
