@@ -8,7 +8,7 @@ Baasic App Settings Service provides an easy way to consume Baasic App Settings 
 
 ### baasicApplicationSettingsService.routeService() 
 
-Provides direct access to `baasicApplicationSettingsService`.
+Provides direct access to `baasicApplicationSettingsRouteService`.
 
 
 **Example**:

@@ -11,7 +11,7 @@ Baasic AngularJS App Settings services and their functions can be found bellow. 
 * [Baasic Security SDK Documentation](../../../baasic-sdk-angularjs-security/wiki)
 * [Baasic Value Set SDK Documentation](../../../baasic-sdk-angularjs-value-set/wiki)
 
-#### baasicApplicationSettingsService
+### baasicApplicationSettingsService
 
 Baasic App Settings Service provides an easy way to consume Baasic App Settings REST API.
 
@@ -42,7 +42,7 @@ var uri = params["model"].links('delete').href;
 
 For more information please see [applicationSettingsService](services-applicationSettingsService) documentation.
 
-#### baasicApplicationSettingsRouteService
+### baasicApplicationSettingsRouteService
 
 Baasic App Settings Route Service provides Baasic route templates which can then be expanded to Baasic REST URI's through the [URI Template](../../../uritemplate-js) by providing it with an object that contains URI parameters. `baasiAapplicationSettingsService` uses `baasicApplicationSettingsRouteService` to obtain a part of needed routes while the other part is obtained through HAL. `baasicApplicationSettingsRouteService` by convention uses the same function names as `baasiAapplicationSettingsService`.
 
