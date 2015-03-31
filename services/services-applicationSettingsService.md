@@ -36,7 +36,11 @@ baasicApplicationSettingsService.get()
 
 ### baasicApplicationSettingsService.update() 
 
-Returns a promise that is resolved once the update application settings action has been performed. This action updates the application setting resource.
+Returns a promise that is resolved once the update application settings action has been performed. This action updates the application setting resource. This function doesn't use `baasicApplicationSettingsRouteService` for obtaining route templates, however `update` route can be obtained from application settings (HAL enabled) objects like this:
+```
+var params = baasicApiService.removeParams(appSettingsObject);
+var uri = params["model"].links('put').href;				 
+```
 
 
 **Example**:
@@ -55,7 +59,11 @@ baasicApplicationSettingsService.update(existingResource)
 
 ### baasicApplicationSettingsService.remove() 
 
-Returns a promise that is resolved once the remove action has been performed. If the action is successfully completed the resource is permanently removed from the system.
+Returns a promise that is resolved once the remove action has been performed. If the action is successfully completed the application resource is permanently removed from the system. This function doesn't use `baasicApplicationSettingsRouteService` for obtaining route templates, however `remove` route can be obtained from application settings (HAL enabled) objects like this:
+```
+var params = baasicApiService.removeParams(appSettingsObject);
+var uri = params["model"].links('delete').href;				 
+```
 
 
 **Example**:
@@ -73,7 +81,11 @@ baasicApplicationSettingsService.remove(existingResource)
 
 ### baasicApplicationSettingsService.activate() 
 
-Returns a promise that is resolved once the activate action has been performed. If the action is successfully completed the application is activated.
+Returns a promise that is resolved once the activate action has been performed. If the action is successfully completed the application is activated. This function doesn't use `baasicApplicationSettingsRouteService` for obtaining route templates, however `activate` route can be obtained from application settings (HAL enabled) objects like:
+```
+var params = baasicApiService.removeParams(appSettingsObject);
+var uri = params["model"].links('activate').href;				 
+```
 
 
 **Example**:
@@ -91,7 +103,11 @@ baasicApplicationSettingsService.activate(existingResource)
 
 ### baasicApplicationSettingsService.deactivate() 
 
-Returns a promise that is resolved once the deactivate action has been performed. If the action is successfully completed the application is deactivated.
+Returns a promise that is resolved once the deactivate action has been performed. If the action is successfully completed the application is deactivated. This function doesn't use `baasicApplicationSettingsRouteService` for obtaining route templates, however `deactivate` route can be obtained from application settings (HAL enabled) objects like this:
+```
+var params = baasicApiService.removeParams(appSettingsObject);
+var uri = params["model"].links('deactivate').href;				 
+```
 
 
 **Example**:
