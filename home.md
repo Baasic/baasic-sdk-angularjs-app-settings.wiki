@@ -48,7 +48,7 @@ Baasic App Settings Route Service provides Baasic route templates which can then
 
 
 ```javascript
-var params = { searchQuery: "myQuery", page: 4, rpp: 3 };
+var params = { searchQuery: "<search-phrase>", page: 4, rpp: 3 };
 var uri = baasicApplicationSettingsRouteService.find.expand(params);
 // uri will yield "/applications/?searchQuery=<search-phrase>&page=4&rpp=3"
 ```
