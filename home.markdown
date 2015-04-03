@@ -1,6 +1,6 @@
 ## App Settings Module
 
-Baasic AngularJS App Settings services and their functions can be found bellow. For further details please check the [API documentation](../../../baasic-rest-api/wiki)
+Baasic AngularJS application settings services and their functions can be found bellow. For further details please check the [API documentation](../../../baasic-rest-api/wiki)
 
 ### SDK Documentation
 * [Baasic Articles SDK Documentation](../../../baasic-sdk-angularjs-articles/wiki)
@@ -13,7 +13,7 @@ Baasic AngularJS App Settings services and their functions can be found bellow. 
 
 ### baasicApplicationSettingsService
 
-Baasic App Settings Service provides an easy way to consume Baasic App Settings REST API.
+Baasic application settings service provides an easy way to consume Baasic App Settings REST API.
 
 Here are a few examples on how to use the `baasicApplicationSettingsService`:
 
@@ -48,9 +48,9 @@ Baasic App Settings Route Service provides Baasic route templates which can then
 
 
 ```javascript
-var params = { searchQuery: "<search-phrase>", page: 4, rpp: 3 };
+var params = { searchQuery: "<search-phrase>", page: 1, rpp: 10 };
 var uri = baasicApplicationSettingsRouteService.find.expand(params);
-// uri will yield "/applications/?searchQuery=<search-phrase>&page=4&rpp=3"
+// uri will yield "/applications/?searchQuery=<search-phrase>&page=1&rpp=10"
 ```
 
 For more information please see [applicationSettingsRouteService](services-applicationSettingsRouteService) documentation.
