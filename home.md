@@ -15,29 +15,4 @@ Baasic AngularJS application settings services and their functions can be found 
 
 Baasic application settings service provides an easy way to consume Baasic App Settings REST API.
 
-Here are a few examples on how to use the `baasicApplicationSettingsService`:
-
-```javascript
-baasicAapplicationSettingsService.get()
-    .success(function(data) {
-        // data variable contains application settings object
-    });
-```
-
-```javascript
-baasicAapplicationSettingsService.deactivate(appSettingsObject)
-    .success(function(data) {
-        // on application deactivated
-    });
-```
-
-For functions such as `remove` and `activate` that don't use `baasicApplicationSettingsRouteService` for obtaining route templates, routes can be obtained from application settings (HAL enabled) objects like this:
-
-```javascript
-var params = baasicApiService.removeParams(appSettingsObject);
-var uri = params["model"].links('delete').href;
-// i.e. if the appSettingsObject had the following id: "4MKkskdd1213mmkk"
-// the uri would yield "/applications/4MKkskdd1213mmkk"
-```
-
 For more information please see [applicationSettingsService](services-applicationSettingsService) documentation.
