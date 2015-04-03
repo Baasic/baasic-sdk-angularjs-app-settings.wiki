@@ -41,16 +41,3 @@ var uri = params["model"].links('delete').href;
 ```
 
 For more information please see [applicationSettingsService](services-applicationSettingsService) documentation.
-
-### baasicApplicationSettingsRouteService
-
-Baasic App Settings Route Service provides Baasic route templates which can then be expanded to Baasic REST URI's through the [URI Template](../../../uritemplate-js) by providing it with an object that contains URI parameters. `baasiAapplicationSettingsService` uses `baasicApplicationSettingsRouteService` to obtain a part of needed routes while the other part is obtained through HAL. `baasicApplicationSettingsRouteService` by convention uses the same function names as `baasiAapplicationSettingsService`.
-
-
-```javascript
-var params = { searchQuery: "<search-phrase>", page: 1, rpp: 10 };
-var uri = baasicApplicationSettingsRouteService.find.expand(params);
-// uri will yield "/applications/?searchQuery=<search-phrase>&page=1&rpp=10"
-```
-
-For more information please see [applicationSettingsRouteService](services-applicationSettingsRouteService) documentation.
