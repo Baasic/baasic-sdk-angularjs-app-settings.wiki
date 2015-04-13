@@ -1,4 +1,4 @@
-**Baasic App. Settings Navigation**
+**Baasic Application Settings Navigation**
 
  * [Home](home)
  * [baasicAppSettings.moduleDefinition](baasicAppSettings.moduleDefinition)
