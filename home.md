@@ -1,4 +1,4 @@
-## App Settings Module
+## Application Settings Module
 
 Baasic AngularJS application settings services and their functions can be found bellow. For further details please check the [API documentation](../../baasic-rest-api/wiki)
 
@@ -13,6 +13,6 @@ Baasic AngularJS application settings services and their functions can be found 
 
 ### baasicApplicationSettingsService
 
-Baasic application settings service provides an easy way to consume Baasic App Settings REST API.
+Baasic application settings service provides an easy way to consume Baasic Application Settings REST API.
 
 For more information please see [applicationSettingsService](services-applicationSettingsService) documentation.
