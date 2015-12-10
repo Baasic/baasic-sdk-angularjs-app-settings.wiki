@@ -9,6 +9,7 @@ Baasic AngularJS application settings services and their functions can be found 
 * [Baasic Key Value SDK Documentation](../../baasic-sdk-angularjs-key-value/wiki)
 * [Baasic Membership SDK Documentation](../../baasic-sdk-angularjs-membership/wiki)
 * [Baasic Security SDK Documentation](../../baasic-sdk-angularjs-security/wiki)
+* [Baasic User Profile SDK Documentation](../../baasic-sdk-angularjs-user-profile/wiki)
 * [Baasic Value Set SDK Documentation](../../baasic-sdk-angularjs-value-set/wiki)
 
 ### baasicApplicationSettingsService
